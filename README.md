@@ -1,4 +1,4 @@
-# Aude Casteigts — Ingénieure logiciel freelance
+# Aude Casteigts — Ingénieure logiciel freelance · Aéro/naval
 
 **Full-stack Python / React · Je conçois, livre et maintiens des applications web en production**
 
