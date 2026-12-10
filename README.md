@@ -1,10 +1,11 @@
-# Aude Casteigts — Ingénieure logiciel freelance · Aéro/naval
+# Aude Casteigts — Ingénieure logiciel freelance · Aéro / naval
 
 **Full-stack Python / React · Je conçois, livre et maintiens des applications web en production**
 
 Ingénieure ISAE-ENSMA, développeuse depuis 2021. J'ai passé deux ans dans l'équipe produit de
 Ouihelp, où j'ai été référente technique de plusieurs chantiers structurants. En freelance,
-j'ai livré seule deux plateformes en production, du recueil du besoin à la maintenance.
+j'ai livré seule deux plateformes en production, du recueil du besoin à la maintenance, dont une
+pour le secteur aérospatial.
 
 ## Ce que je fais pour vous
 
@@ -17,6 +18,7 @@ j'ai livré seule deux plateformes en production, du recueil du besoin à la mai
 ## Expérience
 
 **Ouihelp** · ingénieure de développement logiciel · 2024 → 2026
+
 - 🔎 Co-référente technique de la recherche floue sous PostgreSQL (pg_trgm, index trigrammes), avec un équilibre entre performance et pertinence
 - ⚙️ Référente technique de l'intégration du scheduler Chancy, pour les traitements asynchrones critiques
 - 🤖 Conception d'un cycle de livraison automatisé piloté par l'IA, avec des revues de code par IA dans la CI
@@ -29,24 +31,28 @@ j'ai livré seule deux plateformes en production, du recueil du besoin à la mai
 ## Missions freelance
 
 **[ISSAT](https://issat.com)** · catalogue des formations aérospatiales (FR/EN) · 2025 → aujourd'hui
+
 Site bilingue avec filtres, globe 3D et SEO. Import de données par modèle Excel. Back-office Django avec circuit de validation. Export automatique de brochures.
+
 `Django 5.2` `PostgreSQL 16` `Next.js 15` `React 19` `TypeScript` `Docker`
 
 **[ISAE-ENSMA Alumni](https://isae-ensma-alumni.fr)** · plateforme des anciens élèves · 2024 → aujourd'hui
+
 Annuaire, adhésions, dons et paiements avec Stripe, offres d'emploi, événements. Hébergement sur un VPS, que j'ai migré vers un nouveau serveur sans interruption.
+
 `Django 5` `PostgreSQL` `Stripe` `Next.js` `MUI` `Nginx`
+
+## Logiciel technique aéro et naval
+
+Avec ma formation d'ingénieure aéronautique, je travaille aussi sur des logiciels scientifiques et
+temps réel. J'ai notamment participé au développement du simulateur AC75 d'une équipe de la
+Coupe de l'America, et développé des outils Python de CFD pour un bureau d'études naval.
 
 ## Stack
 
-**Back-end** : Python, Django, DRF, Flask, PostgreSQL, REST / OpenAPI, pandas
-**Front-end** : TypeScript, React, Next.js, Material UI, Tailwind CSS, TanStack Query
-**DevOps** : Docker Compose, Nginx, VPS, GitLab CI/CD, Datadog, Sentry
-
-## Un plus : le logiciel technique
-
-Avec ma formation d'ingénieure aéronautique, je travaille aussi sur des logiciels scientifiques et
-temps réel. J'ai notamment travaillé sur le développement du simulateur AC75 d'une équipe de la Coupe de l'America et
-des outils Python de CFD pour un bureau d'études naval.
+- **Back-end** : Python, Django, DRF, Flask, PostgreSQL, REST / OpenAPI, pandas
+- **Front-end** : TypeScript, React, Next.js, Material UI, Tailwind CSS, TanStack Query
+- **DevOps** : Docker Compose, Nginx, VPS, GitLab CI/CD, Datadog, Sentry
 
 ## Ce que je cherche
 
@@ -61,5 +67,5 @@ Disponible dès maintenant.
 
 ## Me contacter
 
-🇫🇷 français natif · 🇬🇧 anglais courant
-💼 [LinkedIn](https://www.linkedin.com/in/aude-casteigts)
+- 🇫🇷 français natif · 🇬🇧 anglais courant
+- 💼 [LinkedIn](https://www.linkedin.com/in/aude-casteigts)
